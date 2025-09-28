@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class FollowPlayer : MonoBehaviour
 {
+    //This is where we get the player object then set  the camaras postion  off of it.
     // gameobjects are any object in the scene
     public GameObject player;
     private Vector3 offset = new Vector3(0, 5, -7);
